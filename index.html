@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DARK META STUDIOS — Built in the Dark, Sold in the Open</title>
+<title>DARK META STUDIOS — We Make the Tools, You Keep the Keys</title>
 <meta name="description" content="Welcome to Dark Meta Studios — books, music, custom AI chatbots, websites and apps. The storefront of the Aeonmi Ecosystem, at darkmeta.ai.">
-<meta property="og:title" content="DARK META STUDIOS — Built in the Dark, Sold in the Open">
+<meta property="og:title" content="DARK META STUDIOS — We Make the Tools, You Keep the Keys">
 <meta property="og:description" content="Welcome to Dark Meta Studios — books, music, custom AI chatbots, websites and apps. The storefront of the Aeonmi Ecosystem.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://darkmeta.ai/">
@@ -53,7 +53,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content
 .btn-enter{font-family:var(--mono);font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:#050507!important;background:var(--bone);padding:.7rem 1.4rem;border-radius:2rem;opacity:1!important;transition:background .3s!important}
 .btn-enter:hover{background:var(--gold)}
 .btn-enter::after{display:none}
-@media(max-width:760px){.nav-links a:not(.btn-enter){display:none}nav{padding:1.2rem 1.4rem}}
+@media(max-width:760px){nav{padding:1rem 1.4rem;flex-wrap:wrap;row-gap:.7rem}.nav-links{width:100%;justify-content:space-between;gap:.6rem}.nav-links a{font-size:.62rem;letter-spacing:.14em}.btn-enter{padding:.55rem 1rem}}
 
 /* ── HERO ──────────────────────────────── */
 .hero{position:relative;z-index:2;min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:0 1.5rem}
@@ -150,13 +150,13 @@ footer .meta b{color:var(--gold);font-weight:400}
   <div class="hero-ring">
     <svg viewBox="0 0 400 400">
       <defs><path id="ringPath" d="M200,200 m-160,0 a160,160 0 1,1 320,0 a160,160 0 1,1 -320,0"></path></defs>
-      <text><textpath href="#ringPath">dark meta studios · built in the dark · sold in the open · books · bots · websites · apps ·</textpath></text>
+      <text><textpath href="#ringPath">dark meta studios · we make the tools · you keep the keys · books · bots · websites · apps ·</textpath></text>
     </svg>
   </div>
   <p class="hero-eyebrow">darkmeta.ai · the studio</p>
   <h1>
-    <span class="line"><span>Built in the dark.</span></span>
-    <span class="line"><span>Sold in the <em>open.</em></span></span>
+    <span class="line"><span>We make the tools.</span></span>
+    <span class="line"><span>You keep the <em>keys.</em></span></span>
   </h1>
   <p class="hero-sub">Welcome to Dark Meta Studios — books, music, custom AI chatbots, websites and apps, made by one engineer and sold without a middleman.</p>
   <div class="hero-domains">
@@ -328,7 +328,7 @@ $$('.reveal').forEach(el=>{
 });
 
 /* ── MARQUEE ─── */
-const phrase = 'dark meta studios <b>◈</b> built in the dark <b>∞</b> sold in the open <b>∴</b> books · bots · websites <b>α</b> ';
+const phrase = 'dark meta studios <b>◈</b> we make the tools <b>∞</b> you keep the keys <b>∴</b> books · bots · websites <b>α</b> ';
 $('#marqueeTrack').innerHTML = `<span>${phrase.repeat(4)}</span><span>${phrase.repeat(4)}</span>`;
 
 /* ── CARDS: spotlight + tilt ─── */

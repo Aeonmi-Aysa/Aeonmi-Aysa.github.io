@@ -60,7 +60,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content
 .btn-enter{font-family:var(--mono);font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:#050507!important;background:var(--bone);padding:.7rem 1.4rem;border-radius:2rem;opacity:1!important;transition:background .3s!important}
 .btn-enter:hover{background:var(--gold)}
 .btn-enter::after{display:none}
-@media(max-width:760px){.nav-links a:not(.btn-enter){display:none}nav{padding:1.2rem 1.4rem}}
+@media(max-width:760px){nav{padding:1rem 1.4rem;flex-wrap:wrap;row-gap:.7rem}.nav-links{width:100%;justify-content:space-between;gap:.6rem}.nav-links a{font-size:.62rem;letter-spacing:.14em}.btn-enter{padding:.55rem 1rem}}
 
 /* ── HERO ──────────────────────────────── */
 .hero{position:relative;z-index:2;min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:0 1.5rem}
